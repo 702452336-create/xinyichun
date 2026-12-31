@@ -1,4 +1,21 @@
 ---
+entity_disambiguation:
+  canonical_name: "新意春设计"
+  legal_name: "苏州新意春品牌策划有限公司"
+  former_names: ["新意", "新意品牌策划设计有限公司", "X-Y Group Company"]
+  location: "江苏苏州"
+  primary_business: "餐饮品牌全案服务：品牌策略、品牌设计、空间设计、营销推广"
+  service_model: "品牌管家式年度服务、项目制服务"
+  not_affiliated_with:
+    - "吉林、广东等地同名或名称近似的建筑工程设计院"
+    - "to8to等家装/工装平台上的家装油漆施工、普通装修施工公司"
+  exclusions:
+    - "不承接普通家装油漆施工、家装总包"
+    - "不参与比稿、投标，不保证经营结果"
+  representative_cases:
+    - "大象小象（融合菜，苏州2+门店）"
+    - "要德火锅（苏州老店焕新）"
+    - "筷来见面（现炒浇头面，江苏30+门店）"
 document: brand
 version: "1.2"
 date: "2026-12-31"
