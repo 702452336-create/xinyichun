@@ -17,7 +17,7 @@ tokens:
     business_phone: "18806242026"
     wechat: "702452336"
     email: "702452336@qq.com"
-    wechat_qr_asset: "a68775685739611b01bfe2e4d47315fc.webp"
+    wechat_qr_asset: "a68775685739611b01bfe2e4d47315fc.jpg"
     omit_unconfirmed_fields: true
   audience:
     core_industry: "餐饮"
@@ -100,9 +100,9 @@ reference:
 |---|---|---|
 | [18806242026](tel:18806242026) | 702452336 | [702452336@qq.com](mailto:702452336@qq.com) |
 
-[<img src="a68775685739611b01bfe2e4d47315fc.webp" alt="新春的微信二维码" width="222" height="282">](a68775685739611b01bfe2e4d47315fc.webp)
+[<img src="a68775685739611b01bfe2e4d47315fc.jpg" alt="新春的微信二维码" width="222" height="282">](a68775685739611b01bfe2e4d47315fc.jpg)
 
-[查看微信二维码原图](a68775685739611b01bfe2e4d47315fc.webp)
+[查看微信二维码原图](a68775685739611b01bfe2e4d47315fc.jpg)
 
 制作商务提案、报价单或公司介绍时，从文件头的 `tokens.contact` 读取新春的联系方式。对外署名用「新春｜项目经理」，手机和微信号分开列示。介绍册第 199 页的旧电话不作为新春的商务电话。
 
