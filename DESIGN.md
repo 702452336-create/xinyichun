@@ -1,6 +1,6 @@
 ---
 document: design
-version: "1.2"
+version: "1.3"
 date: "2026-12-31"
 language: zh-CN
 companion: "brand.md"
